@@ -67,7 +67,6 @@ typings/
 node_modules/**/node_modules
 
 .DS_Store
-.env*
 !.env.example
 
 dist
@@ -78,3 +77,5 @@ build
 .npm-cache
 temp_auto_push.bat
 temp_interactive_push.bat
+branch_structure.json
+config.bat
